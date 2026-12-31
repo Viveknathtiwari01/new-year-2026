@@ -31,7 +31,7 @@ export const BRAND = {
     'Some wishes deserve more than just a message. Wishing you a wonderful Happy New Year 2027! — Vivek Nath Tiwari',
 } as const;
 
-export const AUTO_ADVANCE_MS = 15000;
+export const AUTO_ADVANCE_MS = 50000;
 
 export const PERSONAL_MESSAGE_PARAGRAPHS: readonly string[] = [
   'May 2027 bring you new opportunities, meaningful experiences, good health, happiness, and the courage to pursue everything you dream of.',

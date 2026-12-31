@@ -58,7 +58,7 @@ export const ExperienceController: React.FC = () => {
     return () => document.removeEventListener('visibilitychange', onVis);
   }, []);
 
-  // 15-second auto-advance from Scene 01 through Scene 06
+  // 50-second auto-advance from Scene 01 through Scene 06
   const shouldAutoAdvance = scene < TOTAL_SCENES && !personalizeOpen && !isTransitioning && !tabHidden;
 
   useEffect(() => {
@@ -121,7 +121,7 @@ export const ExperienceController: React.FC = () => {
 
   return (
     <main className="relative h-full w-full overflow-hidden bg-obsidian text-pearl">
-      {/* Subtle 15-second auto-advance champagne hairline along very top edge */}
+      {/* Subtle 50-second auto-advance champagne hairline along very top edge */}
       {shouldAutoAdvance && !reducedMotion && (
         <div
           aria-hidden="true"
