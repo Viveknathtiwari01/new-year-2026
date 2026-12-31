@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#08090B"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#gold)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M12 42 Q32 22 52 42" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="24" r="5" fill="url(#gold)"/>
+  <circle cx="32" cy="24" r="10" fill="url(#glow)" opacity="0.45"/>
+  <text x="32" y="53" text-anchor="middle" fill="#E8D5B5" font-family="Georgia, serif" font-size="10" letter-spacing="2.2">2027</text>
+  <defs>
+    <linearGradient id="gold" x1="12" y1="18" x2="52" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5F3EF"/>
+      <stop offset="0.5" stop-color="#E8D5B5"/>
+      <stop offset="1" stop-color="#C9A76B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(32 24) rotate(90) scale(10)">
+      <stop stop-color="#E8D5B5"/>
+      <stop offset="1" stop-color="#C9A76B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
