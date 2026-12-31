@@ -137,7 +137,7 @@ export function useAudio() {
   const ctxRef = useRef<AudioContext | null>(null);
   const masterRef = useRef<GainNode | null>(null);
   const dryBusRef = useRef<GainNode | null>(null);
-  const wetBusRef = useRef<GainNode | null>(null);
+  const wetBusRef = useRef<ConvolverNode | null>(null);
   const stringsGainRef = useRef<GainNode | null>(null);
   const schedulerRef = useRef<number | null>(null);
   const activeTimersRef = useRef<number[]>([]);
